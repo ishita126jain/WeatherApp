@@ -1,0 +1,101 @@
+:root{
+ --main-color: #2980b9;
+ --dark-color: #2c3e50;
+ --light-bg: #eaf4fc;
+ --radius: 12px
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--light-bg);
+}
+
+.app{
+    max-width: 420px;
+    margin:40px auto;
+    padding:0 20px;
+    text-align: center;
+}
+
+h1{
+    color: var(--dark-color);
+}
+
+.search{
+    gap: 10px;
+    display: flex;
+}
+
+.search input{
+    flex: 1;            /* available space ko occupy karna (jitni jagah available hai, utni lena).*/
+    border: 2px solid var(--main-color);
+    border-radius: var(--radius);
+    padding: 12px 20px;
+    font-size: 16px;
+}
+
+.search button{
+    padding: 12px 20px;
+    background-color: var(--main-color);
+    border-radius: var(--radius);
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer ;  /*jab user kisi element par mouse le jayega, toh cursor hand (हाथ) jaisa ban jayega. 👆*/
+    transition: background-color 0.3s;
+}
+
+.search button:hover{
+    background-color: #1c5d87;
+}
+
+.card{
+    background-color: white;
+    margin-top: 20px;
+    padding: 24px;
+    border-radius: var(--radius);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.hidden{
+    display: none;
+}
+
+.icon {
+  font-size: 64px;
+  margin: 0;
+}
+
+.temp {
+  font-size: 48px;
+  font-weight: bold;
+  color: var(--dark-color);
+  margin: 5px 0;
+}
+
+.details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 16px;
+  color: #555;
+}
+
+#cityName{
+    color: var(--dark-color);
+    font-size: 30px;
+}
+
+#description{
+    color: var(--dark-color);
+    font-size: 20px;
+}
+
+#status {
+  color: var(--main-color);
+  font-weight: bold;
+}
